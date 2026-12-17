@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GrozzWhisper — Privacy Policy</title>
+  <meta name="description" content="Official Privacy Policy for GrozzWhisper desktop application published by Imam Padilah (Grozzen Software)." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0d9488;
+      --accent-soft: #f0fdfa;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #2dd4bf;
+        --accent-soft: rgba(45, 212, 191, 0.08);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 2rem 1rem 4rem;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.25rem 2rem;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+    h1 {
+      margin: 0 0 0.4rem;
+      font-size: 1.9rem;
+      line-height: 1.25;
+    }
+    .subtitle {
+      margin: 0 0 1.5rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .meta-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.9rem 1.1rem;
+      margin-bottom: 1.75rem;
+      font-size: 0.92rem;
+    }
+    .meta-box div { margin: 0.2rem 0; }
+    h2 {
+      margin: 1.75rem 0 0.6rem;
+      font-size: 1.2rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.35rem;
+    }
+    p, li { color: var(--text); font-size: 0.97rem; }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.45rem; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 0.1rem 0.35rem;
+      border-radius: 5px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 2.25rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">Privacy Policy</span>
+    <h1>GrozzWhisper Privacy Policy</h1>
+    <p class="subtitle">Offline-first AI audio, video, and document transcription workspace — <em>Your Audio. Your Words. Your Control.</em></p>
+
+    <div class="meta-box">
+      <div><strong>Application:</strong> GrozzWhisper (Microsoft Store ID: <code>9MV6JCFNXZJ6</code>)</div>
+      <div><strong>Publisher:</strong> Imam Padilah (Grozzen Software)</div>
+      <div><strong>Effective Date:</strong> December 18, 2026</div>
+    </div>
+
+    <h2>1. Overview &amp; Zero Telemetry</h2>
+    <p>
+      GrozzWhisper is designed around local-first processing. The application does <strong>not</strong> collect telemetry, usage analytics, crash reports, advertising identifiers, or personal accounts. Your recordings, imported media, transcripts, and notes remain on your own computer.
+    </p>
+
+    <h2>2. Local Data Storage</h2>
+    <ul>
+      <li>Audio/video files you import, recorded audio sessions, transcripts, search indexes, and exports (<code>TXT</code>, <code>MD</code>, <code>DOCX</code>, <code>PDF</code>, <code>CSV</code>, <code>JSON</code>, <code>SRT</code>, <code>VTT</code>) are stored and processed locally on your device.</li>
+      <li>When installed as a Windows Microsoft Store package, your application workspace is stored locally inside your user profile directory so your files remain intact under your control.</li>
+      <li>No transcripts, documents, or audio files are transmitted automatically to the publisher or any third party.</li>
+    </ul>
+
+    <h2>3. Microphone Access</h2>
+    <ul>
+      <li>GrozzWhisper declares Windows <code>microphone</code> capability solely to allow live audio recording when you explicitly start a recording inside the application.</li>
+      <li>Audio captured from your microphone is written directly to your local workspace and transcribed locally using the embedded offline speech engine.</li>
+      <li>GrozzWhisper never accesses your microphone in the background or without your explicit action and operating system permission.</li>
+    </ul>
+
+    <h2>4. Internet Access, Strict Offline Mode &amp; Optional AI Connections</h2>
+    <p>
+      GrozzWhisper works offline out of the box and enforces <strong>Strict Offline Mode</strong> by default, blocking outbound network requests until you choose to enable specific optional features:
+    </p>
+    <ul>
+      <li><strong>Optional Speech Model Downloads:</strong> Internet access is used only if you manually choose to download an additional Whisper speech model inside Settings.</li>
+      <li><strong>Optional Local AI Providers:</strong> You may optionally connect GrozzWhisper to local AI runtimes (such as Ollama or LM Studio) running on your own machine (<code>localhost</code>), keeping inference offline.</li>
+      <li><strong>Optional Bring-Your-Own-Key (BYOK) Cloud AI:</strong> Only if you explicitly disable Strict Offline Mode, configure your own third-party API key (for example OpenAI, Google Gemini, Anthropic, OpenRouter, DeepSeek, Groq, or an OpenAI-compatible endpoint), and confirm an AI action, the selected transcript text/prompt is sent directly to your chosen provider under that provider&rsquo;s own privacy policy and terms.</li>
+    </ul>
+
+    <h2>5. API Key Protection</h2>
+    <p>
+      If you optionally store an API key for a third-party AI provider, GrozzWhisper encrypts it locally on Windows using the <strong>Windows Data Protection API (DPAPI)</strong>. API keys are never sent to the publisher and are never stored in plaintext workspace files.
+    </p>
+
+    <h2>6. Static Policy Page &amp; Cookies</h2>
+    <p>
+      This Privacy Policy webpage is static HTML. It sets no cookies, runs no analytics or tracking scripts, and collects no visitor information.
+    </p>
+
+    <h2>7. Your Control &amp; Contact</h2>
+    <p>
+      Because your workspace data is stored locally on your device, you can back up, export, move, or permanently delete your transcripts and recordings at any time directly from your device.
+    </p>
+    <p>
+      For privacy questions or Microsoft Store support inquiries regarding GrozzWhisper, please contact the publisher via:
+      <a href="https://github.com/imampdesign-gif/grozzwhisper-privacy/issues">github.com/imampdesign-gif/grozzwhisper-privacy/issues</a>.
+    </p>
+
+    <footer>
+      &copy; 2026 Imam Padilah &bull; Grozzen Software &bull; GrozzWhisper
+    </footer>
+  </main>
+</body>
+</html>
